@@ -33,3 +33,35 @@ a {
     text-decoration: none;
     color: #F9FAF8;
 }
+
+.hero {
+    display: flex;
+    align-items: center;
+
+    padding: 16px 128px;
+
+    background-color: #1F2937;
+    color: #F9FAF8;
+}
+
+.hero .main-text {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero .secondary-text {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+
+    padding: 8px 32px;
+
+    background-color: #3882F6;
+    color: #F9FAF8;
+
+    font-weight: 700;
+}
