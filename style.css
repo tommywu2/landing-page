@@ -65,3 +65,46 @@ button {
 
     font-weight: 700;
 }
+
+
+
+.information {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 0 5rem;
+
+    color: #1F2937;
+}
+
+.information .main-text {
+    margin: 2rem;
+
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.information .images {
+    display: inherit;
+
+    gap: 48px;
+}
+
+.image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex: 0 0 150px;
+
+    text-align: center;
+}
+
+.image img {
+    border-style: solid;
+    border-radius: 16px;
+
+    border-color: #3882F6;
+}
