@@ -162,3 +162,15 @@ button {
     border-width: 2px;
     border-color: #F9FAF8;
 }
+
+.footer {
+    padding: 32px;
+
+    background-color: #1F2937;
+
+    text-align: center;
+}
+
+.footer .main-text {
+    color: #F9FAF8;
+}
