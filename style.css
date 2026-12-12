@@ -131,3 +131,34 @@ button {
 
     font-weight: 900;
 }
+
+.call-to-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 96px;
+
+    width: fit-content;
+    padding: 32px 64px;
+    margin: 64px auto;
+
+    border-radius: 8px;
+
+    background-color: #3882F6;
+}
+
+.call-to-action .main-text {
+    font-weight: 700;
+    color: #F9FAF8;
+}
+
+.call-to-action .secondary-text {
+    color: #E5E7EB;
+}
+
+.call-to-action button {
+    border-style: solid;
+    border-width: 2px;
+    border-color: #F9FAF8;
+}
