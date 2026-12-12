@@ -108,3 +108,26 @@ button {
 
     border-color: #3882F6;
 }
+
+
+.quote {
+    display: flex;
+    flex-direction: column;
+
+    padding: 10rem 20rem;
+
+    background-color: #E5E7EB;
+    color: #1F2937;
+}
+
+.quote .main-text {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote .author {
+    text-align: right;
+
+    font-weight: 900;
+}
